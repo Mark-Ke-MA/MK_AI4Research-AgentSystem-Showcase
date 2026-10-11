@@ -1,0 +1,5 @@
+{
+  "roots": {},
+  "text_suffixes": [".md", ".txt"],
+  "exclude_components": ["secrets", "credentials", "auth.json*", ".env", ".git"]
+}
