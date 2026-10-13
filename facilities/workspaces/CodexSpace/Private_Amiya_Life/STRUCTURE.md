@@ -1,5 +1,7 @@
 # Private_Amiya_Life 结构规范
 
+[English](../../../../facilities_en/workspaces/CodexSpace/Private_Amiya_Life/STRUCTURE.md) | 简体中文
+
 本目录是阿米娅的私人工作区，承载博士的生活资料、出行记录与经确认的人际关系备忘。
 
 ## 文件与目录职责

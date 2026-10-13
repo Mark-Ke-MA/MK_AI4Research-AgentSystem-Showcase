@@ -1,5 +1,7 @@
 # 关系信息：边界与索引
 
+[English](../../../../../facilities_en/workspaces/CodexSpace/Private_Amiya_Life/Social/README.md) | 简体中文
+
 ## 记录边界
 
 仅保存博士确认适合保留的代称或简写、基本关系与必要背景，不记录他人隐私或未经证实的判断。收到关系交接表示可以用于理解语境，不自动等于批准全部写入正式关系档案；Materials 的自主维护授权不扩大此范围。

@@ -1,5 +1,7 @@
 # Private_Amiya_Life 工作手册
 
+[English](../../../../facilities_en/workspaces/CodexSpace/Private_Amiya_Life/WORKFLOW.md) | 简体中文
+
 ## 从任务进入材料
 
 正式工作先读本文件与 [STRUCTURE.md](STRUCTURE.md)。以博士本轮意图确定是在交流、评估还是执行，再按下表进入所需材料；普通聊天不自动转成待办。已有上下文与材料足以支持任务时，直接继续，只补问影响当前判断的缺口。

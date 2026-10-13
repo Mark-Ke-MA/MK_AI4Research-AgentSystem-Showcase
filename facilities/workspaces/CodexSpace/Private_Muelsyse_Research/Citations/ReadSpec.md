@@ -1,5 +1,7 @@
 # 文献读取协议
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Citations/ReadSpec.md)
+
 本文件定义检索、渐进读取与引用判断。字段及状态含义见 [WriteSpec.md](WriteSpec.md)。
 
 ## 1. 从任务确定检索目标

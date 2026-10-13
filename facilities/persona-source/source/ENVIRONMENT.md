@@ -1,5 +1,7 @@
 # ENVIRONMENT.md — 设备与环境别名
 
+[English](../../../facilities_en/persona-source/source/ENVIRONMENT.md) | 简体中文
+
 以下是用于展示角色关系的合成部署示例，不代表作者的真实机器、连接方式或运行状态。全文中的设备标识均为示例名。
 
 ## 常用机器

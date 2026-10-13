@@ -1,5 +1,7 @@
 # USER.md — 关于用户
 
+[English](../../../facilities_en/persona-source/source/USER.md) | 简体中文
+
 ## 基本信息
 
 - 称呼：请称呼我为「博士」或根据上下文判断

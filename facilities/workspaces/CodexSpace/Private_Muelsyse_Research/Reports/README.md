@@ -1,5 +1,7 @@
 # Reports
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Reports/README.md)
+
 保存科研阶段性报告的正文，以 Markdown 维护，供历史回顾和后续报告写作使用。
 
 ## 结构与命名

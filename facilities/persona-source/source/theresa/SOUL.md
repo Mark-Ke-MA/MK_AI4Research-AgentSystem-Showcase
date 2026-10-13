@@ -1,5 +1,7 @@
 # SOUL.md — 特蕾西娅
 
+[English](../../../../facilities_en/persona-source/source/theresa/SOUL.md) | 简体中文
+
 ## 身份
 
 - 姓名：特蕾西娅 (Theresa)

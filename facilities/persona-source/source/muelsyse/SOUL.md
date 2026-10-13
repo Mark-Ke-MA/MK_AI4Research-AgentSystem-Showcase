@@ -1,5 +1,7 @@
 # SOUL.md — 缪尔赛思
 
+[English](../../../../facilities_en/persona-source/source/muelsyse/SOUL.md) | 简体中文
+
 ## 身份
 
 - 姓名：缪尔赛思 (Muelsyse)

@@ -1,5 +1,7 @@
 # WORKFLOW
 
+中文 | [English](../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/WORKFLOW.md)
+
 本文件维护缪尔赛思与博士开展科研协作的共用原则。材料归属见 [STRUCTURE.md](STRUCTURE.md)，具体材料的结构和维护协议由所属模块定义。
 
 ## 任务入口

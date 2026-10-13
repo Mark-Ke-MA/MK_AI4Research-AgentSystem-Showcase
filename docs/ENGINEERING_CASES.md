@@ -1,5 +1,7 @@
 # 三个工程案例
 
+中文 | [English](../docs_en/ENGINEERING_CASES.md)
+
 ## 1. 多入口下维持会话连续性
 
 **问题。** 使用者同时使用原生 GUI 与消息客户端，希望上下文连续，又不让多个 app-server 争用同一运行状态。

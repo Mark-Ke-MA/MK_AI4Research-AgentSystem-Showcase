@@ -1,5 +1,7 @@
 # GUI 与手机 Remote 控制台
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Kaltsit_System/SysDocs/GUI_CONSOLE.md)
+
 供凯尔希理解博士的前端操作。下文将官方定义、界面观察和待核验事项分别标明；维护重点是影响协作的对象关系与操作效果。公开副本使用合成设备标识，省略私人配对清单、验证日期与恢复经过；界面观察属于历史版本，不能作为当前设备状态。
 
 ## 运行环境、项目与会话

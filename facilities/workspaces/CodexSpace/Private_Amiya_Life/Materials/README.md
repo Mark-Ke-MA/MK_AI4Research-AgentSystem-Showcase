@@ -1,5 +1,7 @@
 # 生活资料：协议与索引
 
+[English](../../../../../facilities_en/workspaces/CodexSpace/Private_Amiya_Life/Materials/README.md) | 简体中文
+
 保存跨任务复用的个人生活背景、偏好和长期资料。阿米娅可在博士已授予的范围内自主整理，无需对已明确的信息逐条再次申请保存；人物关系遵循 [Social 边界](../Social/README.md)，具体行程归入 [Travels](../Travels/README.md)。
 
 ## 结构

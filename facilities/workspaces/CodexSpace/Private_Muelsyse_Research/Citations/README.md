@@ -1,5 +1,7 @@
 # Citations
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Citations/README.md)
+
 科研文献工作库，用于定位论文、判断其支持的论断，并提取准确的引用条目。每篇论文以一张可持续维护的 Markdown 卡片保存；卡片中的结论与证据位置相连，阅读范围与核验状态明确可见。
 
 ## 任务入口

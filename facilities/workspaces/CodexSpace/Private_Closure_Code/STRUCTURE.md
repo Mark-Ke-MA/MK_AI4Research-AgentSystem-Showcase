@@ -1,5 +1,7 @@
 # Private_Closure_Code Structure
 
+[English](../../../../facilities_en/workspaces/CodexSpace/Private_Closure_Code/STRUCTURE.md) | 简体中文
+
 本文件是工作区布局、文档职责和放置规则的权威说明。
 
 ## 顶层结构

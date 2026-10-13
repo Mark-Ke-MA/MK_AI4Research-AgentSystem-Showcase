@@ -1,5 +1,7 @@
 # 求职入口
 
+**中文** | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Theresa_Career/Jobs/README.md)
+
 - [示例类别 A](Category_A/tracker.md)
 - [示例类别 B](Category_B/tracker.md)
 - [示例类别 C](Category_C/tracker.md)

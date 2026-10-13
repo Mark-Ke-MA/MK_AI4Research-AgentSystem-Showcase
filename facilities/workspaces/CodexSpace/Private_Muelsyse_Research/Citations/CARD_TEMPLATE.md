@@ -19,6 +19,8 @@ updated: null
 
 # <论文题名>
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Citations/CARD_TEMPLATE.md)
+
 ## 检索摘要
 
 ### 一句话定位

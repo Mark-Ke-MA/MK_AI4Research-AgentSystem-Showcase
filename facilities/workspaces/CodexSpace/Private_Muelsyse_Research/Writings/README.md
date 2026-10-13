@@ -1,5 +1,7 @@
 # Writings
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Writings/README.md)
+
 科研写作项目的工作区。本文定义项目结构、正文维护、文献使用与交付协议；通用协作和授权边界沿用顶层 [WORKFLOW.md](../WORKFLOW.md)。各项目的具体状态与操作入口由项目 README 维护。
 
 ## 项目结构

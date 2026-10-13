@@ -1,5 +1,7 @@
 # Presentations
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Presentations/README.md)
+
 科研报告材料与研究交流记录的工作区，以报告 PDF、讲稿和现场准备材料支持阅读、讨论与内容复用。通用协作和授权边界沿用顶层 [WORKFLOW.md](../WORKFLOW.md)；文献与证据核查通过 [Citations/README.md](../Citations/README.md) 进入。
 
 ## 项目结构

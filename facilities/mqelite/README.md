@@ -1,5 +1,7 @@
 # MQElite 设施
 
+[English](../../facilities_en/mqelite/README.md) | 简体中文
+
 MQElite 将持久化的 canonical-main 对话证据归档为严格的每日 L2 文档，将 canonical 热数据/活动冷归档与可重建 ingest/index 状态分离。词法检索和有界、按人格限定的 MCP 接口支持召回；历史内容是证据，不授予权限。
 
 `layout/` 保留版本化 runtime、配置和人格数据的实体位置，没有真实消息、摘要密钥、索引或生产配置。空目录表示存储职责，不是已生成的记录。

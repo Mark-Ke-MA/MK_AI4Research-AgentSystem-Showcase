@@ -1,5 +1,7 @@
 # 发布审阅要点
 
+[English](../../../facilities_en/operations/release-review/CHECKPOINTS.md) | 简体中文
+
 - 源码及预期行为可识别。
 - 测试和集成证据对应同一源版本。
 - 配置归属、状态/schema 兼容性与回退依赖明确。

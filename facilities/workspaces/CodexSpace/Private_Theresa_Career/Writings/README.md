@@ -1,5 +1,7 @@
 # 通用文稿
 
+**中文** | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Theresa_Career/Writings/README.md)
+
 公开展示使用空索引模板；不反映私人文稿的类别、状态或数量。
 
 | 用途 | 当前入口 | 状态 |

@@ -1,5 +1,7 @@
 # Private_Closure_Code
 
+[English](../../../../facilities_en/workspaces/CodexSpace/Private_Closure_Code/README.md) | 简体中文
+
 可露希尔与博士维护代码、工程文档和调试协作材料的私人工作区。
 
 这里不是人格定义或 Codex runtime；正式科研代码位于 `Projects/`，长期工程知识位于

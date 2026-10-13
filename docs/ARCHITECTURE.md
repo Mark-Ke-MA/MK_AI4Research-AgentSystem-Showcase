@@ -1,5 +1,7 @@
 # 架构与职责
 
+中文 | [English](../docs_en/ARCHITECTURE.md)
+
 ## 三类不同的状态
 
 | 层 | 权威来源 | 变化方式与生命周期 |

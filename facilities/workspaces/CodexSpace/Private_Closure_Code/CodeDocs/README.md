@@ -1,5 +1,7 @@
 # CodeDocs
 
+[English](../../../../../facilities_en/workspaces/CodexSpace/Private_Closure_Code/CodeDocs/README.md) | 简体中文
+
 可露希尔维护的长期代码知识库。它不是源码镜像，也不是对话日志；它保存跨文件才能看清
 的设计、科学意图、数据契约、来源边界和验证状态。
 

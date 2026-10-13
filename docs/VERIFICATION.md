@@ -1,5 +1,7 @@
 # 运行合成测试
 
+中文 | [English](../docs_en/VERIFICATION.md)
+
 本仓库包含 Cleanup 的纯规划模型与 Observer 的只读协议测试。使用 Python 3.10+ 和兼容 POSIX 的环境；测试自行建立临时材料，不连接真实会话、SSH 或模型服务。
 
 ## Cleanup

@@ -1,5 +1,7 @@
 # 人格定义与运行环境
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Kaltsit_System/SysDocs/PERSONA_RUNTIME.md)
+
 ## 职责与关系
 
 人格源维护稳定身份与行为规则；部署后的指引供运行环境使用；工作区承载任务材料。三者分别由所属系统管理。

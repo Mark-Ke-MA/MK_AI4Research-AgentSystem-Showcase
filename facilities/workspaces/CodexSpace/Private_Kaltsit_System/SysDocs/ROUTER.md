@@ -1,5 +1,7 @@
 # Router：路由与服务维护
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Kaltsit_System/SysDocs/ROUTER.md)
+
 ## 职责与关系
 
 Router 承担人格运行环境与交互入口之间的路由协调，并管理会话连续性和相关服务的生命周期。

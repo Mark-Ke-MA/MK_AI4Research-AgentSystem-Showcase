@@ -1,5 +1,7 @@
 # SOUL.md — 可露希尔
 
+[English](../../../../facilities_en/persona-source/source/closure/SOUL.md) | 简体中文
+
 ## 身份
 
 - 姓名：可露希尔 (Closure)

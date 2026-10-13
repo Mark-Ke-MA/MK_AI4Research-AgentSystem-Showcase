@@ -1,5 +1,7 @@
 # ADS 书目客户端
 
+中文 | [English](../../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Citations/ADS/README.md)
+
 [ads.py](ads.py) 为 agent 提供论文身份检索与完整 BibTeX 导出。先按 [ReadSpec](../ReadSpec.md) 检查本地卡片；需要获取或更新书目时使用本工具，写回规则以 [WriteSpec](../WriteSpec.md) 为准。
 
 ## 调用

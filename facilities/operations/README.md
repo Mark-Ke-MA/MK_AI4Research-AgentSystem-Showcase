@@ -1,5 +1,7 @@
 # 运维、测试与恢复
 
+[English](../../facilities_en/operations/README.md) | 简体中文
+
 参考主机以 launchd 监督人格服务和计划维护。本目录实际存在的 `release-review/`、`validation/`、`recovery/`、`schedules/` 表达不同运行职责；内容是改写文档与结构位，不是已安装的服务配置。
 
 `WORKFLOW.md` 说明从证据、实现到验收、恢复的过程。源码 checkout、构建制品和真实运行状态是不同对象。部分设施执行不可变版本制品，而小型 Cleanup 项目按其文档执行已审核工程源码；本版保留这个差异。

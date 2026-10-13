@@ -1,5 +1,7 @@
 # 文献写入与维护协议
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/Citations/WriteSpec.md)
+
 本文件是卡片 schema 与维护规则的定义位置。使用 [CARD_TEMPLATE.md](CARD_TEMPLATE.md) 建卡；读取方式见 [ReadSpec.md](ReadSpec.md)。新增与修改在工作区已授权的任务范围内执行。
 
 ## 1. 文献身份与目录

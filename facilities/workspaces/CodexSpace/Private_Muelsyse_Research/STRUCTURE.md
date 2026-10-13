@@ -1,5 +1,7 @@
 # Private_Muelsyse_Research
 
+中文 | [English](../../../../facilities_en/workspaces/CodexSpace/Private_Muelsyse_Research/STRUCTURE.md)
+
 缪尔赛思的私人科研工作区，保存文献、科研写作、学术报告与阶段性研究记录。本文定义材料归属和目录职责；协作方式见 [WORKFLOW.md](WORKFLOW.md)，各模块的内部结构与协议由其 README 维护。
 
 ## 顶层结构

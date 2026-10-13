@@ -1,5 +1,7 @@
 # WORKFLOW — 低成本维护协议
 
+**中文** | [English](../../../../facilities_en/workspaces/CodexSpace/Private_Theresa_Career/WORKFLOW.md)
+
 ## 核心约定
 
 信息按 STRUCTURE 归属，一条详细事实由一处维护；摘要保留来源链接。默认更新频率为 `plan.md > Jobs > Writings > Materials > WORKFLOW/STRUCTURE`，Website 与 Life 由各自任务驱动。

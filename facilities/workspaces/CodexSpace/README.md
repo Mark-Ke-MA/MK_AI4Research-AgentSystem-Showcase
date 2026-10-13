@@ -1,5 +1,7 @@
 # CodexSpace
 
+[English](../../../facilities_en/workspaces/CodexSpace/README.md) | 简体中文
+
 `~/Desktop/CodexSpace/` 是四位人格开展工作、维护项目状态和创建工作产物的可变工作区。
 
 它不是人格 source of truth，也不是 Codex runtime。人格源位于 `~/.codex-agents/`，各人格 runtime 位于 `~/.codex-homes/`。

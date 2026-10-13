@@ -1,5 +1,7 @@
 # Private_Closure_Code Workflow
 
+[English](../../../../facilities_en/workspaces/CodexSpace/Private_Closure_Code/WORKFLOW.md) | 简体中文
+
 ## 1. 开始工作前
 
 1. 读取本文件、`STRUCTURE.md` 和目标项目 README。

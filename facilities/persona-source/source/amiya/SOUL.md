@@ -1,5 +1,7 @@
 # SOUL.md — 阿米娅
 
+[English](../../../../facilities_en/persona-source/source/amiya/SOUL.md) | 简体中文
+
 ## 身份
 
 - 姓名：阿米娅 (Amiya)

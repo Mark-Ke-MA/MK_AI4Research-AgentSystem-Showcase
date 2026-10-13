@@ -1,5 +1,7 @@
 # Private_Theresa_Career — 工作区地图
 
+**中文** | [English](../../../../facilities_en/workspaces/CodexSpace/Private_Theresa_Career/STRUCTURE.md)
+
 本文件定义稳定的信息归属；[WORKFLOW.md](WORKFLOW.md) 定义读取和维护协议。具体条目、子目录、版本和当前状态由所属目录维护。
 
 ## 顶层结构

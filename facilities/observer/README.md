@@ -1,5 +1,7 @@
 # 受限 SSH 观察入口
 
+[English](../../facilities_en/observer/README.md) | 简体中文
+
 参考实现采用 owner OS 账户下的专用受限 OpenSSH key 与 forced command，保留 owner 原有完整 SSH 入口。固定程序只提供 roots、list、read、status 等数据操作，解析带引号的 token 而不执行 shell 文本。
 
 摘录实现按请求重新读取策略，使用目录描述符与 no-follow 逐级遍历，拒绝符号链接穿越和多硬链接文本读取，限定后缀、分块大小和目录扫描规模。排除规则跨根别名生效；分页不是文件系统一致性快照。

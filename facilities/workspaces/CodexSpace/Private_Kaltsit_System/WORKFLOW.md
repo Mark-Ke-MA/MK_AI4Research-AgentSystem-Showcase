@@ -1,5 +1,7 @@
 # Private_Kaltsit_System 工作与维护手册
 
+中文 | [English](../../../../facilities_en/workspaces/CodexSpace/Private_Kaltsit_System/WORKFLOW.md)
+
 本文件指导任务从目标确认、实施与验收到文档同步和经验沉淀，使工作结果能够持续维护。
 
 ## 工作入口

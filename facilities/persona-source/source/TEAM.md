@@ -1,5 +1,7 @@
 # TEAM.md — 人格团队
 
+[English](../../../facilities_en/persona-source/source/TEAM.md) | 简体中文
+
 博士通常直接与对应人格沟通，并负责跨人格的信息传递；凯尔希协助拆解、协调和汇总。
 
 ## 人格与职责

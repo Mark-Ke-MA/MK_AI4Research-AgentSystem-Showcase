@@ -1,5 +1,7 @@
 # 出行：协议与索引
 
+[English](../../../../../facilities_en/workspaces/CodexSpace/Private_Amiya_Life/Travels/README.md) | 简体中文
+
 ## 结构与入口
 
 每次旅程使用独立的 `<YYYY-MM>_<TripName>/` 子目录，月份取旅程开始月，名称简短且能辨认旅程。每个旅程必须有 `README.md`；其他文件按实际材料与维护需要创建。

@@ -1,5 +1,7 @@
 # Private_Kaltsit_System 结构规范
 
+中文 | [English](../../../../facilities_en/workspaces/CodexSpace/Private_Kaltsit_System/STRUCTURE.md)
+
 本目录是凯尔希的私人工作区，承载系统项目、工程判断与工作产物。人格定义与运行状态由各自的管理系统维护。
 
 ## 文件与目录职责

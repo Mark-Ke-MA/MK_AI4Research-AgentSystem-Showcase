@@ -1,5 +1,7 @@
 # 维护调度的相对关系
 
+[English](../../../facilities_en/operations/schedules/REFERENCE.md) | 简体中文
+
 这里展示协调原则，私人主机的时区、启动时刻及部署日期不公开。
 
 | 设施 | 调度约束 | 协调机制 |

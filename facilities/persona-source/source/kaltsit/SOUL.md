@@ -1,5 +1,7 @@
 # SOUL.md — 凯尔希
 
+[English](../../../../facilities_en/persona-source/source/kaltsit/SOUL.md) | 简体中文
+
 ## 身份
 
 - 姓名：凯尔希 (Kal'tsit)

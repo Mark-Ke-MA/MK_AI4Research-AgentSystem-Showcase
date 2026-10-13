@@ -1,5 +1,7 @@
 # 权限与能力管理
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Kaltsit_System/SysDocs/PERMISSIONS.md)
+
 ## 职责与关系
 
 权限系统定义当前可访问的资源与可执行的能力；博士的任务授权定义本次工作的目标与范围。行动需要同时满足两者。

@@ -1,5 +1,7 @@
 # Private_ZOOT_Test
 
+[English](../../../../facilities_en/workspaces/CodexSpace/Private_ZOOT_Test/README.md) | 简体中文
+
 `Private_ZOOT_Test/` 是 ZOOT 的持久测试沙盒。ZOOT 是 example-server Codex 架构的专用集成测试 agent，不是四位长期人格之一。
 
 ## 稳定边界

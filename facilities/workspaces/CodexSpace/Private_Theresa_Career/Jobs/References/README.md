@@ -1,5 +1,7 @@
 # 申请与推荐人协调
 
+**中文** | [English](../../../../../../facilities_en/workspaces/CodexSpace/Private_Theresa_Career/Jobs/References/README.md)
+
 推荐人姓名、职称、邮箱与机构通信地址见 [推荐人填表信息](referee_details.md)。本文件用于重复填表；申请排期与信件状态仍由下方工作簿维护。
 
 唯一维护入口：[applications.xlsx](applications.xlsx)。未发送、未提交的事件保留为空／待办，不以草稿代替完成记录。

@@ -1,5 +1,7 @@
 # 人格指引渲染与部署
 
+[English](../../../facilities_en/persona-source/source/REFRESH_AGENTS.md) | 简体中文
+
 `refresh_agents_md.py` 是人工触发的确定性发布工具。源文件、发布制品与运行环境中的采用分别验收；脚本负责文件生成与原子部署，服务和会话生命周期由所属流程管理。
 
 ## 输入模式

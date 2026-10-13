@@ -1,5 +1,7 @@
 # MQElite：长期记忆与归档
 
+中文 | [English](../../../../../facilities_en/workspaces/CodexSpace/Private_Kaltsit_System/SysDocs/MQELITE.md)
+
 ## 职责与关系
 
 MQElite 承担人格长期记忆的归档、索引与召回。人格隔离和历史可追溯性是维护时需要保持的核心性质。

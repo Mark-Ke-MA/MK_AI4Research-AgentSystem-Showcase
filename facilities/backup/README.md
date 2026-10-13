@@ -1,5 +1,7 @@
 # 备份设施
 
+[English](../../facilities_en/backup/README.md) | 简体中文
+
 摘录所依据的备份实现对人格源、runtime、Router、MQElite、owner policy、Cleanup 与工作区的指定根做**尽力而为的在线 tar 快照**，服务保持运行。它的保证弱于数据库一致性检查点。
 
 新归档先写 partial，tar 成功后将旧 current 轮换为 previous，再将新归档提升为 current。排除 socket、缓存、临时文件与共享临时收件区；科研材料不按类型或大小一概丢弃，项目排除项使用明确相对路径。
